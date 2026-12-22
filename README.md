@@ -29,7 +29,7 @@ Live HQ: https://its2pawan.github.io/its2pawan-hq/
 - .github: https://github.com/Its2Pawan/.github
 
 ## Deploy
-Static single file — push `index.html` to a GitHub repo and enable GitHub Pages, or drop it on any static host. No build step, no dependencies.
+Static site — push `index.html`, `og.png` (1200×630 social card), `sitemap.xml` and `robots.txt` together to the GitHub Pages repo. No build step, no dependencies. SEO: keyword-first title, OG/Twitter cards, JSON-LD Person + WebSite + ItemList, canonical + hreflang, image sitemap entry.
 
 ## Donate
 - SOL: `8S4q4L142kkvZAxokXBUxFqXzFrZWq2NTd69xVsJZ2RJ`
