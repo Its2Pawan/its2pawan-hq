@@ -1,0 +1,26 @@
+# Its2Pawan — Official HQ
+
+[![GitHub](https://img.shields.io/badge/GitHub-Its2Pawan-black?logo=github)](https://github.com/Its2Pawan)
+[![Modrinth](https://img.shields.io/badge/Modrinth-Its2Pawan-1bd96a?logo=modrinth)](https://modrinth.com/user/Its2Pawan)
+[![Portfolio](https://img.shields.io/badge/Portfolio-its2pawan.us.ci-f5c518)](https://its2pawan.us.ci/)
+
+Official identity / backlink HQ for **Its2Pawan** (Pawan Kumar) — every verified profile in one dark premium page.
+
+## Profiles
+- GitHub: https://github.com/Its2Pawan
+- Modrinth: https://modrinth.com/user/Its2Pawan
+- Hangar: https://hangar.papermc.io/Its2Pawan
+- dev.to: https://dev.to/its2pawan
+- Hashnode: https://hashnode.com/@its2pawan
+- Portfolio: https://its2pawan.us.ci/
+- Instagram: https://www.instagram.com/its2pawan/
+
+## Deploy
+Static single file — push `index.html` to a GitHub repo and enable GitHub Pages, or drop it on any static host. No build step, no dependencies.
+
+## Donate
+- SOL: `8S4q4L142kkvZAxokXBUxFqXzFrZWq2NTd69xVsJZ2RJ`
+- USDT (BNB Chain): `0x13240C3a8C1416aa7Ce7B41ab61CeF7B19cf06C9`
+- LTC: `LgKc1NhBS6J7J8Eh8YQkLpcz2rMasWnbD3`
+
+Collected & built by Its2Pawan.

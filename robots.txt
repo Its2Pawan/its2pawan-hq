@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://its2pawan.us.ci/sitemap.xml
