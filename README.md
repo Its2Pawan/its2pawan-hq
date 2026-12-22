@@ -17,7 +17,7 @@ Official identity / backlink HQ for **Its2Pawan** (Pawan Kumar) — every verifi
 Each badge links to the corresponding Its2Pawan profile, so visitors can verify the same identity across code, Minecraft plugins, writing, deployments, and social platforms.
 
 ## Profiles
-- GitHub: https://github.com/Its2Pawan
+- GitHub: https://github.com/Its2Pawan (also ALLAY-XD-20: https://github.com/ALLAY-XD-20)
 - Modrinth: https://modrinth.com/user/Its2Pawan
 - Hangar: https://hangar.papermc.io/Its2Pawan
 - dev.to: https://dev.to/its2pawan
