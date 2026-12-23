@@ -3,13 +3,11 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://its2pawan.github.io/its2pawan-hq/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://its2pawan.github.io/its2pawan-hq/og.png</image:loc>
-      <image:title>Its2Pawan official HQ — Pawan Kumar</image:title>
-      <image:caption>Its2Pawan (Pawan Kumar) — Minecraft plugins, Discord bots and Android apps</image:caption>
+      <image:title>Its2Pawan (Pawan Kumar) — Official HQ</image:title>
+      <image:caption>Pawan Kumar (Its2Pawan), backend and plugin engineer from Delhi — Minecraft plugins, Discord bots and open-source tools</image:caption>
     </image:image>
   </url>
 </urlset>
