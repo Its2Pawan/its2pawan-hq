@@ -3,11 +3,11 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://its2pawan.github.io/its2pawan-hq/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <image:image>
       <image:loc>https://its2pawan.github.io/its2pawan-hq/og.png</image:loc>
-      <image:title>Its2Pawan (Pawan Kumar) — Official HQ</image:title>
-      <image:caption>Pawan Kumar (Its2Pawan), backend and plugin engineer from Delhi — Minecraft plugins, Discord bots and open-source tools</image:caption>
+      <image:title>Its2Pawan — Pawan Kumar, Vibe Coder</image:title>
+      <image:caption>Pawan Kumar (Its2Pawan), Vibe Coder and backend/plugin engineer from Delhi — Minecraft plugins, Discord bots and open-source tools</image:caption>
     </image:image>
   </url>
 </urlset>
