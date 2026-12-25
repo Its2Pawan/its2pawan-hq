@@ -1,15 +1,15 @@
-# Its2Pawan — Official HQ
+# Its2Pawan — Pawan Kumar, Vibe Coder | Official HQ
 
 [![GitHub](https://img.shields.io/badge/GitHub-Its2Pawan-black?logo=github)](https://github.com/Its2Pawan)
 [![Modrinth](https://img.shields.io/badge/Modrinth-Its2Pawan-1bd96a?logo=modrinth)](https://modrinth.com/user/Its2Pawan)
 [![Portfolio](https://img.shields.io/badge/Portfolio-its2pawan.us.ci-f5c518)](https://its2pawan.us.ci/)
 
-Official identity / backlink HQ for **Its2Pawan** (Pawan Kumar) — every verified profile in one dark premium page.
+Official identity / backlink HQ for **Its2Pawan** — Pawan Kumar, Vibe Coder from Delhi, India. Every verified profile (GitHub, YouTube, Instagram, dev.to, Hashnode, Medium, Modrinth, itch.io, portfolio) in one dark premium page.
 
 Live HQ: https://its2pawan.github.io/its2pawan-hq/
 
 ## Profiles
-- GitHub: https://github.com/Its2Pawan
+- GitHub: https://github.com/Its2Pawan · GitHub (ALLAY-XD-20): https://github.com/ALLAY-XD-20
 - Modrinth: https://modrinth.com/user/Its2Pawan
 - Hangar: https://hangar.papermc.io/Its2Pawan
 - dev.to: https://dev.to/its2pawan
